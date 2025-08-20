@@ -1,0 +1,2 @@
+# Pythonkurssi
+Omat python ohjelmakoodit
